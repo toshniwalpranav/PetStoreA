@@ -1,0 +1,4 @@
+14:54:53.662 [main] INFO  api.test.UserTest - **creating user**
+14:55:03.302 [main] INFO  api.test.UserTest - **user is created**
+14:59:37.885 [main] INFO  api.test.UserTest - **creating user**
+14:59:47.036 [main] INFO  api.test.UserTest - **user is created**
